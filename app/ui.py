@@ -133,7 +133,7 @@ def job_page(job: dict, draft: str | None, note: str | None = None) -> str:
 <h1>{_badge(job["score"])} {_esc(job.get("title",""))}</h1>
 <div class="status">{_esc(job.get("company",""))} · {_esc(job.get("location",""))} ·
 {_esc(job.get("salary",""))} · proto {job.get("prototype_fit",0)}/10 · {_esc(job["source"])}<br>
-<a href="{_esc(job.get("url",""))}" rel="noopener">original posting ↗</a></div>
+<a href="{_esc(job.get("url",""))}" target="_blank" rel="noopener noreferrer">original posting ↗</a></div>
 <p class="kw"><b>matched:</b> {kws("strong")} <b>· proto:</b> {kws("prototype")} <b>· avoids:</b> {kws("negative")}
 <b>· location:</b> {kws("location_good")} / {kws("location_bad")}</p>
 {note_html}
